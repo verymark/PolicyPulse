@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T06:13:59.215353+00:00",
-  "total": 1206,
+  "generated_at": "2026-12-19T05:55:33.051505+00:00",
+  "total": 1211,
   "sources": {
+    "ecb": 283,
+    "boe": 193,
+    "bis": 75,
     "federal_reserve": 155,
-    "boe": 192,
-    "ecb": 281,
+    "safe": 153,
     "mof_state_council": 77,
-    "bis": 74,
     "nbs": 181,
-    "safe": 152,
     "pboc": 56,
     "nfra": 20,
     "csrc": 18
   },
   "last_run": {
-    "completed_at": "2026-12-18T06:13:59.215374+00:00",
+    "completed_at": "2026-12-19T05:55:33.051524+00:00",
     "sources": {
       "pboc": {
         "fetched": 23,
@@ -22,8 +22,8 @@
         "skipped": 23,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 4,
-        "last_run": "2026-12-18T06:13:35.688610+00:00",
+        "zero_new_streak": 5,
+        "last_run": "2026-12-19T05:55:15.801073+00:00",
         "last_error": null
       },
       "nbs": {
@@ -32,18 +32,18 @@
         "skipped": 15,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 3,
-        "last_run": "2026-12-18T06:13:41.068344+00:00",
+        "zero_new_streak": 4,
+        "last_run": "2026-12-19T05:55:19.783144+00:00",
         "last_error": null
       },
       "safe": {
         "fetched": 20,
-        "new": 0,
-        "skipped": 20,
+        "new": 1,
+        "skipped": 19,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 2,
-        "last_run": "2026-12-18T06:13:45.146223+00:00",
+        "zero_new_streak": 0,
+        "last_run": "2026-12-19T05:55:21.620032+00:00",
         "last_error": null
       },
       "csrc": {
@@ -52,28 +52,28 @@
         "skipped": 18,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 311,
-        "last_run": "2026-12-18T06:13:48.456927+00:00",
+        "zero_new_streak": 312,
+        "last_run": "2026-12-19T05:55:23.907880+00:00",
         "last_error": null
       },
       "mof_state_council": {
         "fetched": 25,
-        "new": 1,
-        "skipped": 24,
+        "new": 0,
+        "skipped": 25,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 0,
-        "last_run": "2026-12-18T06:13:52.450411+00:00",
+        "zero_new_streak": 1,
+        "last_run": "2026-12-19T05:55:26.794828+00:00",
         "last_error": null
       },
       "federal_reserve": {
         "fetched": 20,
-        "new": 3,
-        "skipped": 17,
+        "new": 0,
+        "skipped": 20,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 0,
-        "last_run": "2026-12-18T06:13:53.567515+00:00",
+        "zero_new_streak": 1,
+        "last_run": "2026-12-19T05:55:27.951082+00:00",
         "last_error": null
       },
       "ecb": {
@@ -83,27 +83,27 @@
         "status": "success",
         "failure_streak": 0,
         "zero_new_streak": 0,
-        "last_run": "2026-12-18T06:13:55.247057+00:00",
+        "last_run": "2026-12-19T05:55:29.424258+00:00",
         "last_error": null
       },
       "boe": {
         "fetched": 50,
-        "new": 4,
-        "skipped": 46,
+        "new": 1,
+        "skipped": 49,
         "status": "success",
         "failure_streak": 0,
         "zero_new_streak": 0,
-        "last_run": "2026-12-18T06:13:56.767373+00:00",
+        "last_run": "2026-12-19T05:55:30.491035+00:00",
         "last_error": null
       },
       "bis": {
-        "fetched": 6,
-        "new": 0,
+        "fetched": 7,
+        "new": 1,
         "skipped": 6,
         "status": "success",
         "failure_streak": 0,
-        "zero_new_streak": 3,
-        "last_run": "2026-12-18T06:13:58.204794+00:00",
+        "zero_new_streak": 0,
+        "last_run": "2026-12-19T05:55:32.043635+00:00",
         "last_error": null
       }
     }
@@ -112,52 +112,52 @@
     "sources": {
       "pboc": {
         "failure_streak": 0,
-        "zero_new_streak": 4,
+        "zero_new_streak": 5,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:35.688610+00:00"
+        "last_run": "2026-12-19T05:55:15.801073+00:00"
       },
       "nbs": {
         "failure_streak": 0,
-        "zero_new_streak": 3,
+        "zero_new_streak": 4,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:41.068344+00:00"
+        "last_run": "2026-12-19T05:55:19.783144+00:00"
       },
       "federal_reserve": {
         "failure_streak": 0,
-        "zero_new_streak": 0,
+        "zero_new_streak": 1,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:53.567515+00:00"
+        "last_run": "2026-12-19T05:55:27.951082+00:00"
       },
       "ecb": {
         "failure_streak": 0,
         "zero_new_streak": 0,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:55.247057+00:00"
+        "last_run": "2026-12-19T05:55:29.424258+00:00"
       },
       "safe": {
         "failure_streak": 0,
-        "zero_new_streak": 2,
+        "zero_new_streak": 0,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:45.146223+00:00"
+        "last_run": "2026-12-19T05:55:21.620032+00:00"
       },
       "boe": {
         "failure_streak": 0,
         "zero_new_streak": 0,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:56.767373+00:00"
+        "last_run": "2026-12-19T05:55:30.491035+00:00"
       },
       "csrc": {
         "failure_streak": 0,
-        "zero_new_streak": 311,
+        "zero_new_streak": 312,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:48.456927+00:00"
+        "last_run": "2026-12-19T05:55:23.907880+00:00"
       },
       "nfra": {
         "failure_streak": 0,
@@ -168,10 +168,10 @@
       },
       "mof_state_council": {
         "failure_streak": 0,
-        "zero_new_streak": 0,
+        "zero_new_streak": 1,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:52.450411+00:00"
+        "last_run": "2026-12-19T05:55:26.794828+00:00"
       },
       "fred": {
         "failure_streak": 0,
@@ -189,10 +189,10 @@
       },
       "bis": {
         "failure_streak": 0,
-        "zero_new_streak": 3,
+        "zero_new_streak": 0,
         "last_status": "success",
         "last_error": null,
-        "last_run": "2026-12-18T06:13:58.204794+00:00"
+        "last_run": "2026-12-19T05:55:32.043635+00:00"
       },
       "iea": {
         "failure_streak": 1,
@@ -207,30 +207,23 @@
     {
       "source_id": "pboc",
       "type": "zero_new_streak",
-      "streak": 4,
+      "streak": 5,
       "message": "No new items in consecutive runs. Check selectors or endpoint.",
-      "last_run": "2026-12-18T06:13:35.688610+00:00"
+      "last_run": "2026-12-19T05:55:15.801073+00:00"
     },
     {
       "source_id": "nbs",
       "type": "zero_new_streak",
-      "streak": 3,
+      "streak": 4,
       "message": "No new items in consecutive runs. Check selectors or endpoint.",
-      "last_run": "2026-12-18T06:13:41.068344+00:00"
+      "last_run": "2026-12-19T05:55:19.783144+00:00"
     },
     {
       "source_id": "csrc",
       "type": "zero_new_streak",
-      "streak": 311,
+      "streak": 312,
       "message": "No new items in consecutive runs. Check selectors or endpoint.",
-      "last_run": "2026-12-18T06:13:48.456927+00:00"
-    },
-    {
-      "source_id": "bis",
-      "type": "zero_new_streak",
-      "streak": 3,
-      "message": "No new items in consecutive runs. Check selectors or endpoint.",
-      "last_run": "2026-12-18T06:13:58.204794+00:00"
+      "last_run": "2026-12-19T05:55:23.907880+00:00"
     }
   ]
 }
